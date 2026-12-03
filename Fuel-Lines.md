@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/fuel-lines/>
+
 # Fuel Lines
 
 NeroPower has two fuel lines. The **standard line** runs on Uranium Pellets and Fuel Rods. The

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/fission-reactor/>
+
 # Fission Reactor
 
 The Fission Reactor is NeroPower's mid-game generator: a hollow cube of **Fission Casing** with a

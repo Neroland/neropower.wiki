@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/waste/>
+
 # Waste
 
 Every rod that burns becomes waste, and waste has to go somewhere. NeroPower's back end cools it,

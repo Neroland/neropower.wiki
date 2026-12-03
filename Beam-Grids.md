@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/beam-grids/>
+
 # Beam Grids
 
 [Beamed Power](Beamed-Power.md) covers the Beam Transmitter, Receiver, Relay and Orbital Receiver.

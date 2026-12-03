@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/quest-chapter/>
+
 # Quest Chapter
 
 NeroPower ships a quest pack for **NeroQuests**: the chapter *Reactor Log* (`neropower:reactor_log`,

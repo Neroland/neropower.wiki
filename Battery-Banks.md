@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/battery-banks/>
+
 # Battery Banks
 
 NeroPower adds three tiers of **Battery Cell** and a **Battery Bank Controller** that pools the

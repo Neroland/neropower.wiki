@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/>
+
 # NeroPower Wiki
 
 Player- and contributor-facing documentation for **NeroPower**, an optional power-depth add-on to

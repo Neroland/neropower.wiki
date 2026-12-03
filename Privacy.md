@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/privacy/>
+
 # Privacy
 
 What NeroPower stores about players, and how to erase it. The full disclosure, including the

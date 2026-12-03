@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/rtg-and-stirling/>
+
 # RTG and Stirling
 
 Two small generators whose output is a function of **state** rather than a flat number: the

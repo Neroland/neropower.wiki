@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/configuration/>
+
 # Configuration
 
 NeroPower's settings live in **`config/neropower.properties`**, managed by Neroland Core's shared

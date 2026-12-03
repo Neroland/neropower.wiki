@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/beamed-power/>
+
 # Beamed Power
 
 Beamed power moves energy across the map without a cable: a **Beam Transmitter** aims a straight,

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/link-module/>
+
 # Link Module
 
 NeroPower registers a module with Neroland Core's NeroLink API, so the **NeroLink** companion app can

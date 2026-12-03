@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neropower/tools/>
+
 # Tools
 
 NeroPower adds four hand tools and two upgrade modules. None of them stores anything about you: every
